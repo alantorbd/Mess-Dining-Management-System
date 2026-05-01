@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:background="@drawable/back_profile"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    tools:context=".ShowBazarActivity">
+
+    <include
+        layout="@layout/custom_toolbar_layout_back" />
+
+    <!-- Meal Input Section -->
+    <LinearLayout
+        android:id="@+id/meal_input_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_below="@+id/custom_toolbar"
+
+        >
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:background="#FF0000"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Date"
+                android:textSize="25sp"
+                android:layout_marginLeft="20dp"
+                android:textColor="@color/white"
+                android:layout_alignParentStart="true"
+                android:textStyle="bold"
+                android:paddingVertical="10dp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:text="Type"
+                android:textSize="25sp"
+
+                android:layout_centerInParent="true"
+                android:textStyle="bold"
+                android:paddingVertical="10dp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Amount"
+                android:textSize="25sp"
+                android:textColor="@color/white"
+                android:layout_marginRight="20dp"
+                android:layout_alignParentEnd="true"
+                android:textStyle="bold"
+                android:paddingVertical="10dp"/>
+
+
+
+
+        </RelativeLayout>
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_bazar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+
+
+
+
+
+
+    </LinearLayout>
+
+
+
+
+</RelativeLayout>

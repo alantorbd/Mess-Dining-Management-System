@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/backwelcome"
+    tools:context=".LoginActivity">
+
+    <ImageView
+        android:id="@+id/logoImageView"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="50dp"
+        android:layout_marginBottom="70dp"
+        android:src="@mipmap/ic_launcher1"
+        android:contentDescription="Manage the Mess Dining" />
+
+    <TextView
+        android:id="@+id/appNameTextView1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="10dp"
+
+        android:fontFamily="@font/aclonica"
+        android:text="Welcome to Our"
+        android:textColor="#3F51B5"
+        android:textSize="40sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/appNameTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="10dp"
+
+        android:fontFamily="@font/aclonica"
+        android:text="Mess Dining App"
+        android:textColor="#3F51B5"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+
+
+
+    <Button
+        android:id="@+id/loginButton"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+
+        android:layout_marginTop="51dp"
+        android:backgroundTint="#1738FF"
+        android:paddingTop="12dp"
+        android:paddingBottom="10dp"
+
+        android:text="Sign In"
+        android:textColor="@android:color/white"
+        android:textSize="16sp" />
+    <Button
+        android:id="@+id/regButton"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#9921F4"
+        android:paddingTop="10dp"
+        android:paddingBottom="12dp"
+        android:textAlignment="center"
+        android:text="Sign Up"
+        android:textColor="@android:color/white"
+        android:textSize="16sp" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="70dp"
+        android:layout_gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="serif"
+            android:text="Sign in with Social Media"
+            android:textColor="#C200FF"
+            android:textSize="20sp">
+
+        </TextView>
+
+        <LinearLayout
+            android:layout_marginTop="10dp"
+            android:layout_gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/circleimage"
+                android:padding="5dp"
+                android:layout_marginEnd="10dp"
+                android:contentDescription="twiter"
+                android:src="@drawable/twitter_outline">
+
+            </ImageView>
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/circleimage"
+                android:layout_marginEnd="10dp"
+                android:padding="5dp"
+                android:src="@drawable/facebook_outline">
+
+            </ImageView>
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/circleimage"
+                android:padding="5dp"
+                android:src="@drawable/linkedin_outline">
+
+            </ImageView>
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

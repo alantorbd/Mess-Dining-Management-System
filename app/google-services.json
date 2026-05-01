@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "939320023643",
+    "project_id": "mess-dining",
+    "storage_bucket": "mess-dining.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939320023643:android:54bc842cee18b1919d7d7e",
+        "android_client_info": {
+          "package_name": "com.example.messdining"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZDNENz-3TxafA9Lj-JWDp7za4VNgd7Cg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

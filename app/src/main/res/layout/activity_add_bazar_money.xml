@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:context=".AddBazarMoneyActivity"
+    android:background="@drawable/backfrom_dark">
+
+
+    <include
+        layout="@layout/custom_toolbar_layout_back" />
+
+    <!-- Meal Input Section -->
+    <LinearLayout
+        android:id="@+id/meal_input_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_above="@+id/bottom_nav_layout"
+        android:layout_margin="16dp"
+
+        android:gravity="center_horizontal"
+        android:layout_centerInParent="true">
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/aoboshi_one"
+            android:paddingVertical="50dp"
+            android:text="ADD BAZAR COST"
+            android:textColor="#000000"
+            android:textSize="30sp" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            app:cardCornerRadius="12dp"
+            app:cardElevation="8dp"
+            android:layout_marginBottom="16dp"
+            android:padding="16dp"
+            android:layout_gravity="center_horizontal">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="12dp"
+                android:paddingHorizontal="12dp"
+                android:background="#E1FFE0">
+
+
+                <EditText
+
+                    android:id="@+id/person_input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter Person Name"
+                    android:background="@drawable/spinner_border"
+                    android:padding="12dp"
+                    android:layout_marginBottom="12dp"
+                    android:textColorHint="#000000"
+                    android:inputType="textPersonName" />
+
+                <EditText
+                    android:id="@+id/cost_input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter Bazar Cost"
+                    android:background="@drawable/spinner_border"
+                    android:padding="12dp"
+                    android:layout_marginBottom="12dp"
+                    android:textColorHint="#000000"
+                    android:inputType="number" />
+
+                <EditText
+                    android:id="@+id/editTextDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter Date"
+                    android:background="@drawable/spinner_border"
+                    android:padding="12dp"
+                    android:layout_marginBottom="12dp"
+                    android:textColorHint="#000000"
+                    android:focusable="false"
+                    android:clickable="true" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+
+        <Button
+            android:id="@+id/buttonSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Submit"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginBottom="10dp"
+            android:paddingVertical="14dp"
+            android:textSize="17dp"
+            android:backgroundTint="#00A955"
+            android:textColor="@android:color/white"
+            android:elevation="4dp" />
+    </LinearLayout>
+
+
+</RelativeLayout>

@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MessDining" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">#03A9F4</item>
+        <item name="colorPrimaryDark">#FFFFFF</item>
+
+        <!-- Secondary brand color. -->
+        <!--        <item name="colorSecondary">@color/black</item>-->
+
+    </style>
+
+    <style name="Theme.MessDining" parent="Base.Theme.MessDining" />
+</resources>

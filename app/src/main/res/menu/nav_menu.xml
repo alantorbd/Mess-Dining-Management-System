@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- This item contains the sign out button -->
+    <item android:title="Account Actions">
+        <menu>
+            <item
+                android:id="@+id/nav_sign_out"
+                android:icon="@drawable/baseline_exit_to_app_24"
+                android:title="Sign Out" />
+        </menu>
+    </item>
+</menu>

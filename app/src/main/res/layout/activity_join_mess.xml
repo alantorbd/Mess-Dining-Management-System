@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/backjoinmess"
+    tools:context=".JoinMessActivity">
+
+    <ImageView
+        android:id="@+id/logoImageView"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_centerHorizontal="true"
+        tools:ignore="color"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="32dp"
+        android:src="@mipmap/ic_launcher1"
+
+        android:contentDescription="Create Your Mess Now" />
+
+
+    <TextView
+        android:id="@+id/appNameTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/logoImageView"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:layout_centerHorizontal="true"
+        android:fontFamily="@font/aclonica"
+        android:text="Create Your Mess Now"
+        android:textColor="#3F51B5"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+
+    <TextView
+        android:id="@+id/entermesstext"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@+id/appNameTextView"
+        android:layout_marginBottom="-111dp"
+        android:text="Enter Mess Name: "
+
+        android:textSize="20sp" />
+
+    <EditText
+        android:id="@+id/mess_name_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/appNameTextView"
+        android:layout_marginTop="104dp"
+        android:layout_marginBottom="16dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="e.g. STA HALL"
+        android:inputType="textEmailAddress"
+        android:maxLines="1"
+        android:padding="12dp"
+        android:textColorHint="#767883" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@+id/mess_name_input"
+        android:layout_marginBottom="-51dp"
+        android:text="Enter New Mothth Title: "
+
+        android:textSize="20sp" />
+
+    <EditText
+        android:id="@+id/mess_month_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/mess_name_input"
+        android:layout_marginTop="38dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="e.g. August"
+        android:inputType="textPassword"
+        android:maxLines="1"
+        android:padding="12dp"
+        android:textColorHint="#94A5B3" />
+
+    <Button
+        android:id="@+id/create_mess_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/mess_month_input"
+        android:layout_marginTop="51dp"
+        android:backgroundTint="#03A9F4"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:text="Create Mess Now"
+        android:textColor="@android:color/white"
+        android:textSize="16sp" />
+
+
+    <TextView
+        android:id="@+id/jjj"
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/create_mess_btn"
+        android:layout_marginTop="25dp"
+        android:layout_centerHorizontal="true"
+        android:text="--OR--"
+        android:textColor="#000000"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/join_mess_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/jjj"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#03A9F4"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:text="Join Mess Now"
+        android:textColor="@android:color/white"
+        android:textSize="16sp" />
+
+
+
+</RelativeLayout>
